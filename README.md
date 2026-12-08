@@ -130,3 +130,13 @@ The repeatable seed creates 8 companies, 48 published jobs, 8 candidates, defaul
 The repository includes Vercel SPA rewrite configuration for the frontend. Backend hosting, production database hosting, persistent private file storage, TLS, backups, email delivery, monitoring, and CI/CD must be configured by the deployment environment. Run `alembic upgrade head` before starting a new release. The project intentionally does not require Docker.
 
 See [`docs/production-readiness-audit.md`](docs/production-readiness-audit.md) for the capability map, verified improvements, and remaining release blockers.
+
+## Screenshots
+
+![TrackHire jobs page](docs/trackhire-jobs-v2.png)
+
+![ATS match on desktop](docs/trackhire-ats-v2.png)
+
+![ATS match on mobile](docs/trackhire-ats-mobile-v2.png)
+
+![TrackHire in dark mode](docs/trackhire-dark-v2.png)

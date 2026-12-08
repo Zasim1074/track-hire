@@ -85,3 +85,13 @@ Remaining launch risks: local-storage tokens are exposed to successful XSS; ther
 ## Honest assessment
 
 TrackHire has a solid tested core for candidate applications and recruiter interview workflows, and is materially safer and more deployable after this audit. It is not yet verified production-ready for a public multi-tenant SaaS launch because notifications, admin operations, account recovery/verification, E2E coverage, and production infrastructure are still absent.
+
+## Screenshots
+
+![TrackHire jobs page](trackhire-jobs-v2.png)
+
+![ATS match on desktop](trackhire-ats-v2.png)
+
+![ATS match on mobile](trackhire-ats-mobile-v2.png)
+
+![TrackHire in dark mode](trackhire-dark-v2.png)
